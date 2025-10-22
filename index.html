@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeopardy Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JEOPARDY!</h1>
+        </header>
+        
+        <div class="game-info">
+            <div class="score-board">Score: <span id="score">0</span></div>
+            <div class="controls">
+                <button id="restart-game">Restart Game</button>
+            </div>
+        </div>
+        
+        <div id="game-board" class="game-board">
+            <!-- Game board will be populated by JavaScript -->
+        </div>
+        
+        <div id="loading" class="loading">Loading Jeopardy board...</div>
+    </div>
+
+    <script src="https://unpkg.com/jquery"></script>
+    <script src="https://unpkg.com/axios/dist/axios.js"></script>
+    <script src="https://unpkg.com/lodash"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
